@@ -1,0 +1,52 @@
+[11-Jul-2025 18:51:40 Europe/Berlin] Received POST data: Array
+(
+    [program_name] => Full-Stack Development
+    [full_name] => Chigozie Okeye
+    [email] => okeyechigozie3@gmail.com
+    [phone] => 08130413479
+    [education] => master
+    [experience] => intermediate
+    [goals] => jhghgfhjkl
+    [payment] => full
+)
+
+[11-Jul-2025 18:51:41 Europe/Berlin] Attempting to insert: Array
+(
+    [:program_name] => Full-Stack Development
+    [:full_name] => Chigozie Okeye
+    [:email] => okeyechigozie3@gmail.com
+    [:phone] => 08130413479
+    [:education] => master
+    [:experience] => intermediate
+    [:goals] => jhghgfhjkl
+    [:payment] => full
+    [:ip_address] => ::1
+)
+
+[11-Jul-2025 18:51:41 Europe/Berlin] Insert successful, affected rows: 1
+[11-Jul-2025 18:53:08 Europe/Berlin] Received POST data: Array
+(
+    [program_name] => Digital Marketing
+    [full_name] => Chigozie Miracle
+    [email] => okeyechigozie3@gmail.com
+    [phone] => 08130413479
+    [education] => bachelor
+    [experience] => intermediate
+    [goals] => jkhjjklsjhdg
+    [payment] => installment
+)
+
+[11-Jul-2025 18:53:08 Europe/Berlin] Attempting to insert: Array
+(
+    [:program_name] => Digital Marketing
+    [:full_name] => Chigozie Miracle
+    [:email] => okeyechigozie3@gmail.com
+    [:phone] => 08130413479
+    [:education] => bachelor
+    [:experience] => intermediate
+    [:goals] => jkhjjklsjhdg
+    [:payment] => installment
+    [:ip_address] => ::1
+)
+
+[11-Jul-2025 18:53:08 Europe/Berlin] Insert successful, affected rows: 1
